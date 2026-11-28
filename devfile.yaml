@@ -110,7 +110,7 @@ commands:
       component: openclaw
       commandLine: openclaw doctor
       workingDir: /opt/data/config
-  - id: terminal ui
+  - id: terminal-ui
     exec:
       label: Open OpenClaw terminal ui
       component: openclaw 
@@ -122,8 +122,3 @@ commands:
       component: openclaw
       commandLine: openclaw gateway stop 2>/dev/null; openclaw gateway
       workingDir: /opt/data/config
-starterProjects:
-  - name: openclaw
-    git:
-      remotes:
-        origin: https://github.com/che-incubator/openclaw-placeholder.git
