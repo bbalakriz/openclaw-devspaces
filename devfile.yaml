@@ -22,6 +22,9 @@ components:
       memoryRequest: 256Mi
       mountSources: true
   - name: openclaw
+    attributes:
+      container-overrides:
+        imagePullPolicy: Always  
     container:
       image: quay.io/balki404/openclaw:2026.7.1
       mountSources: true
